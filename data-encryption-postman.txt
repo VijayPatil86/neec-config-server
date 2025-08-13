@@ -3,3 +3,8 @@ POST http://localhost:9050/encrypt
 Body: Raw Text
 in request body editor <data-to-encrypt>
 result: c0a71834a02...
+-->
+Start your new Config Server application.
+Use an API client to POST a secret to the http://localhost:9050/actuator/encrypt endpoint to get the encrypted version.
+Update your auth-service.properties file in the Git repository with the new {cipher}.... encrypted value.
+Finally, start your auth-service application and verify that it successfully pulls and decrypts its configuration from the Config Server.
