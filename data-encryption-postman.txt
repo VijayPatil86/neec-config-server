@@ -1,0 +1,5 @@
+Content-Type: text/plain
+POST http://localhost:9050/encrypt
+Body: Raw Text
+in request body editor <data-to-encrypt>
+result: c0a71834a02...
